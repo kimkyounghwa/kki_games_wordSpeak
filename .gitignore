@@ -1,0 +1,18 @@
+# Flutter/Dart
+word_speak_game/build/
+word_speak_game/.dart_tool/
+word_speak_game/.packages
+word_speak_game/.flutter-plugins
+word_speak_game/.flutter-plugins-dependencies
+*.iml
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
